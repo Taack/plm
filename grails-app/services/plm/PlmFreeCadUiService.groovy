@@ -351,7 +351,7 @@ class PlmFreeCadUiService implements WebAttributes, GrailsConfigurationAware {
         if (fieldInfoTo && fieldInfoTo.value) to = fieldInfoTo.value.toString()
 
         if (from != to) {
-            String i18n = tr('content.became.from.to.label', fieldInfoFrom ? tr(fieldInfoFrom) : fieldInfoTo ? tr(fieldInfoTo) : ' unknown ', TaackUiEnablerService.sanitizeString(from.take(30)), TaackUiEnablerService.sanitizeString(to.take(30)))
+            String i18n = tr('content.became.from.to.label', fieldInfoFrom ? tr(fieldInfoFrom) : fieldInfoTo ? tr(fieldInfoTo) : ' unknown ', Parameter.sanitizeString(from.take(30)), Parameter.sanitizeString(to.take(30)))
             "<li>$i18n</li>"
         } else ''
     }
