@@ -49,6 +49,11 @@ class PlmSearchService implements TaackSearchService.IIndexService {
         else null
     }
 
+    @Override
+    Boolean isIndexed(GormEntity entity) {
+        entity instanceof PlmFreeCadPart ? Boolean.TRUE : null
+    }
+
     UiBlockSpecifier buildSearchBlock(String q) {
         taackSearchService.search(q, PlmController.&search as MC, PlmFreeCadPart)
     }
